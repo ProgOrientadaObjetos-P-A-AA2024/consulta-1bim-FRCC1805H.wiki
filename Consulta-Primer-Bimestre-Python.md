@@ -116,6 +116,7 @@ Para el caso de los operadores, existe un método mágico asociado (que podemos 
 ![magic-methods](https://github.com/ProgOrientadaObjetos-P-A-AA2024/consulta-1bim-FRCC1805H/assets/147664269/b80910d7-24c1-42c0-a9b8-53c4bc597771)
 
 Equivalencia entre operador y método mágico
+
 Extrapolando esta idea a nuestro universo StarWars, podríamos establecer que dos droides son iguales si su nombre es igual, independientemente de que tengan distintos números de serie:
 
 class Droid:
